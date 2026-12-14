@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "funmod",
+  "version": "${version}",
+  "name": "FunMod",
+  "description": "Клиентский мод: меню, подсветка, фрикам, туман, блеск, положение рук.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.funmod.FunModClient"]
+  },
+  "mixins": [
+    { "config": "funmod.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
